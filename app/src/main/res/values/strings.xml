@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">输入按钮示例</string>
+    <string name="hint_input">请输入内容</string>
+    <string name="btn_text">获取输入内容</string>
+</resources>
